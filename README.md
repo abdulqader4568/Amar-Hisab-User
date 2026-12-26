@@ -1,2 +1,15 @@
-# Amar-Hisab-User
-Amar Hisab – A simple personal finance &amp; expense tracker Android app to manage daily income-expense, loans, account transfers, and PDF reports.
+‎#### Amar Hisab (আমার হিসাব)
+‎
+‎দৈনন্দিন ব্যক্তিগত আয়-ব্যয়, হাতখরচ, সঞ্চয় এবং দেনা-পাওনার হিসাব সহজে ও নিরাপদে সংরক্ষণের জন্য তৈরি একটি আধুনিক অ্যান্ড্রয়েড অ্যাপ।
+‎
+‎✨ প্রধান সুবিধাসমূহ:
+· ‎ব্যক্তিগত আয়-ব্যয় হিসাব: প্রতিদিনের জমা, খরচ ও সঞ্চয়ের সহজ রেকর্ড।
+· ‎দেনা-পাওনা ম্যানেজমেন্ট: ব্যক্তিগত লেনদেন ও ধার-দেনার নিখুঁত হিসাব।
+· ‎ক্লাউড ব্যাকআপ ও সিঙ্ক: আপনার ব্যক্তিগত হিসাব নিরাপদে সংরক্ষণের সুবিধা।
+· ‎পিন (PIN) লক নিরাপত্তা: ব্যক্তিগত তথ্য সুরক্ষিত রাখতে শক্তিশালী পিন সিকিউরিটি।
+‎
+‎📥 অ্যাপ ডাউনলোড করুন:
+
+‎* **[সর্বশেষ ভার্সন ডাউনলোড করুন (Download Latest APK)](https://github.com/abdulqader4568/Amar-Hisab-User/releases/latest)**
+‎---
+‎© 2026 Amar Hisab. All rights reserved.
